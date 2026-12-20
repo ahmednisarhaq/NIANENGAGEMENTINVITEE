@@ -1,0 +1,13 @@
+{
+  "name": "ahmed-neha-engagement-invite",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Ahmed & Neha's engagement invite: A Sky Full of Stars. Static site + RSVP API for Vercel.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "node scripts/build.mjs && node server.js",
+    "test": "node scripts/smoke-test.mjs"
+  },
+  "engines": { "node": ">=18.17" }
+}
