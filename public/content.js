@@ -18,7 +18,7 @@ const content = {
     title: 'Engagement celebration',
     inviteLine: 'With joy, we invite you to the engagement ceremony of',
     dateLabel: 'Sunday, 24 January 2027',
-    arrivalLabel: '5:00 PM',
+    arrivalLabel: '4:00 PM',
     // Countdown target, fixed in UTC so it is correct in every time zone.
     // 24 January 2027, 17:00 PKT (UTC+5) = 12:00 UTC.
     startUtc: '2027-01-24T12:00:00Z',
@@ -66,8 +66,7 @@ const content = {
     maxGuests: 6, // highest "Number of guests attending" a guest can choose
     contacts: [
       { name: 'Imran Balagamwala', phone: '0300-9247918' },
-      { name: 'Nisar Ul Haq', phone: '0300-3971358' },
-      { name: 'Muntaha Nisar', phone: '0339-2757119' },
+      { name: 'Shoaib Balagamwala', phone: '0300-8640154' },
       // TODO: replace placeholder number for Shoaib Balagamwala.
       { name: 'Shoaib Balagamwala', phone: '0300-0000000', placeholder: true },
     ],
