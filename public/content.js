@@ -43,8 +43,8 @@ const content = {
   },
 
   schedule: [
-    { time: '5:00 PM', title: 'Arrival and Photos' },
-    { time: '6:00 PM', title: 'Sundowner' },
+    { time: '4:00 PM', title: 'Arrival and Photos' },
+    { time: '5:45 PM', title: 'Sundowner' },
     { time: '6:45 PM', title: 'Ring Ceremony' },
     { time: '7:30 PM', title: 'Food and Refreshments' },
     { time: '9:00 PM', title: 'Close of the night' },
