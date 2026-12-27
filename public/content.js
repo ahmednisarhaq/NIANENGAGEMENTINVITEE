@@ -34,7 +34,7 @@ const content = {
     mapLink: 'https://maps.app.goo.gl/Qviex1qQnGkLpGKw9',
     // Keyless Google Maps embed (no API key). If the pin is slightly off,
     // change this search text, e.g. to the house name or coordinates "24.81,67.03".
-    mapEmbedQuery: 'Aunty Park, Clifton Block 5, Karachi',
+    mapEmbedQuery: "24.8186537,67.0283342",
     heroImage: {
       // Lightly painted version of the venue garden photo, sky removed
       base: 'assets/images/venue-garden-painted',
