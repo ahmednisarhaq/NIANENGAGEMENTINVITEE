@@ -20,8 +20,8 @@ const content = {
     dateLabel: 'Sunday, 24 January 2027',
     arrivalLabel: '4:00 PM',
     // Countdown target, fixed in UTC so it is correct in every time zone.
-    // 24 January 2027, 17:00 PKT (UTC+5) = 12:00 UTC.
-    startUtc: '2027-01-24T12:00:00Z',
+    // 24 January 2027, 16:00 PKT (UTC+5) = 11:00 UTC.
+    startUtc: '2027-01-24T11:00:00Z',
     // Calendar (.ics) end: 21:00 PKT = 16:00 UTC.
     endUtc: '2027-01-24T16:00:00Z',
     timeZoneLabel: 'Pakistan Standard Time',
