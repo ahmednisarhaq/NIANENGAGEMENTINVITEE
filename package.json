@@ -9,5 +9,10 @@
     "start": "node scripts/build.mjs && node server.js",
     "test": "node scripts/smoke-test.mjs"
   },
-  "engines": { "node": ">=18.17" }
+  "engines": {
+    "node": "24.x"
+  },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.0.2"
+  }
 }
